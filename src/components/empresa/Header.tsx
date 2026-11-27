@@ -7,7 +7,7 @@ export default function Header(){
                 ConectaTech
             </Text>
             <Text style={styles.subtitulo}>
-                Tecnologia que aproxima soluções.
+                Tecnologia que aproxima soluções
             </Text>
         </View>
     );
@@ -15,10 +15,11 @@ export default function Header(){
 
 const styles = StyleSheet.create({
   container: {
-    backgroundColor: '#1D4ED8',
+    backgroundColor: '#00C853',
     padding: 24,
     borderRadius: 16,
     alignItems: 'center',
+    margin: 30,
   },
   titulo: {
     fontSize: 28,
@@ -27,7 +28,7 @@ const styles = StyleSheet.create({
   },
   subtitulo: {
     fontSize: 14,
-    color: '#DBEAFE',
+    color: '#ffffff',
     marginTop: 8,
     textAlign: 'center',
   },
