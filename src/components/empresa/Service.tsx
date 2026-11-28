@@ -1,13 +1,21 @@
 import { StyleSheet, Text, View } from 'react-native';
+type ServiceProps = {
+  titulo: string,
+  descricao: string,
+  preco: number
+}
 
-export default function Service(){
+export default function Service({titulo,descricao,preco}:ServiceProps){
     return(
         <View style={styles.card}>
             <Text style={styles.titulo}>
-                Desenvolvimento de Sistemas
-            </Text>
+              {titulo}
+            </Text><br />
             <Text style={styles.descricao}>
-                Criamos soluções digitais para empresas que desejam modernizar seus processos.
+                {descricao}
+            </Text><br />
+            <Text style={styles.preco}>
+                A partir de R${preco.toFixed(2)}
             </Text><br />
             {/* <Image source={require('@/assets/IMG/Modernizacao.png')}
               style={styles.logo}/> */}
@@ -33,14 +41,21 @@ const styles = StyleSheet.create({
   },
 descricao: {
     fontSize: 15,
-    color: '#000000',
+    color: '#464646',
     lineHeight: 23,
     textAlign: 'center'
   },
 logo: {
-        width: 500,
-        height: 300,
-        borderRadius: 5,
-        alignSelf: 'center'
+      width: 500,
+      height: 300,
+      borderRadius: 5,
+      alignSelf: 'center'
     },
+preco: {
+    fontWeight: 'bold',
+    fontSize: 18,
+    color: '#15803d',
+    lineHeight: 23,
+    textAlign: 'center'
+  },
 });
