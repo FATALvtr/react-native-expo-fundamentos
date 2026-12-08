@@ -1,13 +1,18 @@
 import { StyleSheet, Text, View } from 'react-native';
 
-export default function Header(){
+type HeaderProps ={
+  nome: string,
+  slogan: string
+}
+
+export default function Header(props:HeaderProps){
     return(
         <View style={styles.container}>
             <Text style={styles.titulo}>
-                ConectaTech
+                {props.nome}
             </Text>
             <Text style={styles.subtitulo}>
-                Tecnologia que aproxima soluções
+                {props.nome}
             </Text>
         </View>
     );
